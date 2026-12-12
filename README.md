@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/LNT199/makefun-noodles-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
 
 A packet of instant noodles reviews the person who boils it at 2 a.m.
-The evidence is a salad photo from Tuesday.
+The evidence is a second fork at 2:14.
 
 ## Run it
 
